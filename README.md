@@ -14,8 +14,6 @@
   <a href="https://leetcode.com/u/ihsuhk">
     <img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
   </a>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=UdayiniKhushi&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 </p>
 
 
