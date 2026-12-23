@@ -1,0 +1,22 @@
+
+name: Mochi
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mochi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: sohamd22/mochi-github@v1
+        with:
+          name: Khushi
+          role: CS (Mathematics & Computing) student at NSUT
+          fields: Python, Generative AI, Full-Stack Development
