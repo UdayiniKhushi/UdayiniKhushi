@@ -15,21 +15,6 @@
     <img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
   </a>
 </p>
-
----
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="mochi-dark.svg">
-    <img
-      alt="Mochi, whose mood follows my commits"
-      src="mochi-light.svg"
-      width="830">
-  </picture>
-</p>
-
 ---
  
 ## 🚀 Projects I've Built
